@@ -1,0 +1,38 @@
+# ==========================
+# Excel Voice Automation Backend Dependencies
+# ==========================
+
+# --- Core Excel handling ---
+openpyxl>=3.1.0
+pandas>=1.5.0
+
+# --- Speech & Audio ---
+pyttsx3>=2.90
+SpeechRecognition>=3.10.0
+openai-whisper>=20231117
+resemblyzer>=0.1.1
+sounddevice>=0.4.4
+soundfile>=0.10.3
+pyaudio>=0.2.13
+
+# --- NLP & Command Parsing ---
+spacy>=3.4.0
+fuzzywuzzy>=0.18.0
+python-Levenshtein>=0.20.0
+rapidfuzz>=2.13.0  # faster alternative
+
+# --- Backend / Server ---
+flask>=2.3.0
+flask-cors>=4.0.0
+firebase-admin>=6.5.0
+google-cloud-firestore>=2.14.0
+
+# --- Utilities & Misc ---
+requests>=2.31.0
+typing-extensions>=4.5.0
+setuptools>=65.5.0
+wheel>=0.38.0
+
+# --- Optional ---
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
